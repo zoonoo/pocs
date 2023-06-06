@@ -1,0 +1,1 @@
+curl -w "\n" --header "Content-Type: application/json" --request POST --data '{"userPoolId": "us-east-1_YQbIBdzmX", "tenant_id": "999", "userName": "test@test.com", "email": "test@test.com", "firstName": "Test", "lastName": "User", "role": "tenantAdmin", "tier": "Advanced"}' $INVOKE_URL/user/create
