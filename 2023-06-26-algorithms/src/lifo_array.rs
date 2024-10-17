@@ -18,7 +18,7 @@ impl<T: Copy> LIFO<T> for LIFOArray<T> {
     }
 
     fn pop_front(&mut self) -> Option<T> {
-        Some(self.stack[0])
+        None
     }
 }
 
