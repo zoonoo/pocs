@@ -1,2 +1,9 @@
 target/
 .vscode/
+.bsp/
+.metals/
+.scala-build/
+.ipynb_checkpoints/
+.DS_Store
+.env
+2023-04-10-aws-workshop/token
